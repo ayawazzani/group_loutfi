@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Cart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="top-nav">
+  <div class="logo">🟢 StockFlow</div>
+  <div>
+    <a href="index.html">Products</a>
+    <a href="login.html">Login</a>
+  </div>
+</nav>
+
+<section class="cart-page">
+  <h1>Checkout</h1>
+
+  <div class="checkout-layout">
+    <div class="checkout-form">
+      <h3>Shipping Information</h3>
+      <input placeholder="First Name">
+      <input placeholder="Last Name">
+      <input placeholder="Email">
+      <input placeholder="Phone">
+      <input placeholder="Address">
+    </div>
+
+    <div class="order-summary">
+      <h3>Order Summary</h3>
+      <div id="cart"></div>
+      <hr>
+      <h3>Total: <span id="total">0 DH</span></h3>
+      <button onclick="confirmOrder()" class="green-btn">Place Order</button>
+    </div>
+  </div>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>

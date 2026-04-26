@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Stock</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="admin-body">
+
+<aside class="sidebar">
+  <h2>StockFlow</h2>
+  <p>Inventory Management</p>
+
+  <a class="active">Dashboard</a>
+  <a>Products</a>
+  <a>Stock Movement</a>
+  <a>Orders</a>
+  <a>Clients</a>
+  <a>Reports</a>
+  <a>Settings</a>
+
+  <button onclick="logout()" class="logout-btn">Logout</button>
+</aside>
+
+<main class="admin-main">
+  <div class="admin-top">
+    <input placeholder="Search products, orders, clients...">
+    <strong>Admin User</strong>
+  </div>
+
+  <h1>Stock Movement</h1>
+  <p>Track all inventory movements and transactions</p>
+
+  <div id="admin" class="admin-table"></div>
+
+  <button onclick="resetDemo()" class="reset-btn">Reset Demo</button>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

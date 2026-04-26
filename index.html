@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Loutfi Group - Products</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="store-nav">
+  <div class="brand">
+    <img src="images/logo-loutfi.jpg" alt="Loutfi Group" class="brand-logo">
+    <div>
+      <strong>LOUTFI GROUP</strong>
+      <span>Beauty & Hygiene Products</span>
+    </div>
+  </div>
+
+  <div class="nav-links">
+    <a href="index.html" class="active-link">Home</a>
+    <a href="#products">Products</a>
+    <a>About</a>
+    <a>Contact</a>
+  </div>
+
+  <div class="nav-icons">
+    <span>🔍</span>
+    <span>♡</span>
+    <a href="cart.html" class="cart-icon">🛒 <b id="cartCount">0</b></a>
+    <span>👤</span>
+  </div>
+</nav>
+
+<section class="hero">
+  <div>
+    <h1>Produits de beauté, hygiène et entretien</h1>
+    <p>Découvrez les produits distribués par Loutfi Group.</p>
+    <a href="#products" class="hero-btn">Voir les produits</a>
+  </div>
+</section>
+
+<section class="shop-page">
+  <h1>Categories</h1>
+  <p>Choisissez une catégorie de produits</p>
+
+  <div class="category-grid">
+    <div class="category-card">
+      <img src="images/body-care.jpg" alt="Body Care">
+      <h3>Body Care</h3>
+    </div>
+
+    <div class="category-card">
+      <img src="images/face-care.jpg" alt="Face Care">
+      <h3>Face Care</h3>
+    </div>
+
+    <div class="category-card">
+      <img src="images/hair-care.jpg" alt="Hair Care">
+      <h3>Hair Care</h3>
+    </div>
+
+    <div class="category-card">
+      <img src="images/personal-hygiene.jpg" alt="Personal Hygiene">
+      <h3>Personal Hygiene</h3>
+    </div>
+
+    <div class="category-card">
+      <img src="images/fragrance.jpg" alt="Fragrance">
+      <h3>Fragrance & Mist</h3>
+    </div>
+
+    <div class="category-card">
+      <img src="images/home-care.jpg" alt="Home Care">
+      <h3>Home Care</h3>
+    </div>
+
+    <div class="category-card">
+      <img src="images/beverages.jpg" alt="Beverages">
+      <h3>Beverages</h3>
+    </div>
+  </div>
+
+  <h1 id="products">All Products</h1>
+  <p>Explore our collection of products</p>
+
+  <div class="search-row">
+    <input placeholder="🔍 Search products...">
+    <button>☷ Filters</button>
+  </div>
+
+  <div class="categories">
+    <button class="cat-active">All Products</button>
+    <button>Body Care</button>
+    <button>Face Care</button>
+    <button>Hair Care</button>
+    <button>Personal Hygiene</button>
+    <button>Fragrance</button>
+    <button>Home Care</button>
+    <button>Beverages</button>
+  </div>
+
+  <div id="productsList" class="shop-grid"></div>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>

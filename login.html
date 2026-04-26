@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>StockFlow Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-body">
+
+  <div class="auth-card">
+    <div class="auth-icon">🔒</div>
+
+    <h1>Welcome Back</h1>
+    <p>Sign in to your StockFlow account</p>
+
+    <label>Email Address</label>
+    <input id="loginEmail" type="email" placeholder="admin@stockflow.com">
+
+    <label>Password</label>
+    <input id="loginPassword" type="password" placeholder="Enter your password">
+
+    <div class="auth-row">
+      <span><input type="checkbox"> Remember me</span>
+      <a href="#">Forgot password?</a>
+    </div>
+
+    <button onclick="loginAdmin()" class="green-btn">Login as Admin</button>
+    <button onclick="continueCustomer()" class="outline-btn">Continue as Customer</button>
+
+    <p class="bottom-text">
+      Don't have an account?
+      <a href="register.html">Sign up</a>
+    </p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

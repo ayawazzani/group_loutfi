@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Sign Up</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-body">
+
+  <div class="auth-card">
+    <div class="auth-icon">👤</div>
+
+    <h1>Create Account</h1>
+    <p>Create your customer account</p>
+
+    <label>Full Name</label>
+    <input id="regName" type="text" placeholder="Enter your name">
+
+    <label>Email</label>
+    <input id="regEmail" type="email" placeholder="Enter your email">
+
+    <label>Password</label>
+    <input id="regPassword" type="password" placeholder="Enter your password">
+
+    <button onclick="registerCustomer()" class="green-btn">Sign up</button>
+
+    <p class="bottom-text">
+      Already have an account?
+      <a href="login.html">Login</a>
+    </p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
